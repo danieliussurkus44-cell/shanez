@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "shane",
+	"version": "${version}",
+	"name": "Shane",
+	"description": "Shane client mod",
+	"authors": ["Danie"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.shane.Shane"],
+		"client": ["com.example.shane.ShaneClient"]
+	},
+	"mixins": [
+		"shane.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
